@@ -3,365 +3,360 @@
 <head>
 <meta charset="utf-8">
 <link rel="icon" type="image/jpeg" href="https://univers.rodolphetorrestirado.com/assets/logos/rodolphe-r-bleu.jpeg">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080e22">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#040b18">
 <title>Univers Nav — Mon Univers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#070d20;--panel:rgba(15,29,59,.82);--line:rgba(119,185,255,.28);--text:#eff7ff;--muted:#a8bbd8;--cyan:#76e7ff;--violet:#a18cff;--glass:rgba(255,255,255,.09)}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--text);font:15px/1.5 Inter,system-ui,sans-serif;background:radial-gradient(ellipse at 50% 0%,#3159a455,transparent 42%),radial-gradient(ellipse at 12% 70%,#a45baf22,transparent 35%),linear-gradient(145deg,#050a18,#0c1731 55%,#090f22)}
-button,input{font:inherit}button{cursor:pointer}.shell{max-width:1280px;margin:auto;padding:20px 18px 48px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.1em;color:var(--cyan);font-size:13px}.brand-logo{width:38px;height:38px;object-fit:contain;filter:drop-shadow(0 3px 10px #6aaaff55)}.top small{color:var(--muted)}.top-actions{display:flex;gap:8px;align-items:center}.soft-btn,.menuitem,.tool-btn{border:1px solid var(--line);color:var(--text);background:var(--glass);border-radius:13px;padding:9px 13px}.soft-btn:hover,.tool-btn:hover{background:#ffffff18}.menubar{display:flex;align-items:center;gap:18px;margin:17px 0 0;padding:10px 14px;border:1px solid #ffffff25;border-radius:22px;background:rgba(255,255,255,.045);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}.menuitem{display:flex;align-items:center;gap:9px;border:0;background:transparent;padding:2px 4px;font-size:14px}.bubble{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;border:1px solid #ffffff70;background:#ffffff1f;box-shadow:inset 0 1px 5px #ffffff30,0 4px 14px #0002;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);font-size:15px;transition:.2s}.menuitem:hover .bubble,.menuitem[aria-pressed=true] .bubble{background:#ffffff3d;transform:translateY(-1px)}.menuhint{margin-left:auto;color:var(--muted);font-size:11px}.hero{text-align:center;padding:clamp(22px,5vw,45px) 10px 25px}.orb{width:76px;height:76px;margin:0 auto 13px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff 0,#a8f4ff 7%,#68a9ed 28%,#986bd1 58%,#e67cbd 80%,#25224e 100%);box-shadow:0 0 28px #72dcff99,0 0 65px #aa75e866,inset -15px -18px 28px #090e2b;animation:pulse 4s ease-in-out infinite}@keyframes pulse{50%{transform:scale(1.07);box-shadow:0 0 45px #72dcffcc,0 0 95px #aa75e899}}h1{display:flex;align-items:center;justify-content:center;gap:12px;font-size:clamp(28px,5vw,42px);line-height:1.08;margin:0 0 8px}.name-bubble{width:25px;height:25px;flex:none;border-radius:50%;border:1px solid rgba(255,220,239,.9);background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.98),rgba(255,225,242,.78) 42%,rgba(255,173,215,.34) 100%);box-shadow:inset 0 1px 7px rgba(255,255,255,.95),0 0 16px rgba(255,190,224,.42),0 3px 10px rgba(0,0,0,.14);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}.hero p{color:var(--muted);max-width:680px;margin:0 auto}.browser{border:1px solid var(--line);border-radius:23px;background:linear-gradient(145deg,rgba(18,34,67,.94),rgba(8,17,37,.94));box-shadow:0 22px 65px #0006;overflow:hidden}.chrome{padding:13px;border-bottom:1px solid var(--line);background:#09162d99}.toolbar{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.navbtn{width:39px;height:39px;border-radius:12px;border:1px solid var(--line);background:#142747;color:var(--text);font-size:17px}.navbtn:disabled{opacity:.35;cursor:not-allowed}.address{display:flex;gap:8px;flex:1;min-width:190px}.address input,.page-input{width:100%;min-width:0;border:1px solid var(--line);border-radius:13px;background:#07142b;color:var(--text);padding:11px 14px;outline:none}.address input:focus,.page-input:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #76e7ff18}.go{border:0;border-radius:12px;padding:0 18px;background:linear-gradient(110deg,#3badd0,#8c72dc);color:white;font-weight:750}.tabs{display:flex;gap:7px;align-items:center;margin-top:11px;overflow-x:auto;padding-bottom:2px}.tab{max-width:230px;min-width:90px;display:flex;align-items:center;gap:8px;padding:8px 11px;border:1px solid var(--line);border-radius:12px;background:#0b1932;color:var(--muted);white-space:nowrap;overflow:hidden}.tab.active{background:#1b3860;color:white;border-color:#76e7ff88}.tab span{overflow:hidden;text-overflow:ellipsis}.tab-add{width:35px;height:35px;flex:none;border:1px solid var(--line);border-radius:11px;background:#142747;color:white;font-size:20px}.page-tools{display:flex;gap:8px;align-items:center;padding:10px 13px;border-bottom:1px solid var(--line);flex-wrap:wrap}.page-input{flex:1;min-width:170px;padding:9px 12px}.page-tools .tool-btn{padding:8px 12px}.screen-wrap{position:relative;background:#050914;min-height:300px;display:grid;place-items:center;overflow:hidden}.screen-wrap img{display:block;width:100%;height:auto;max-height:78vh;object-fit:contain;cursor:crosshair;user-select:none;-webkit-user-drag:none}.screen-empty{padding:55px 20px;text-align:center;color:var(--muted)}.screen-empty strong{display:block;color:var(--text);font-size:18px;margin-bottom:8px}.statusbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 13px;background:#09162d;color:var(--muted);font-size:12px}.statusbar span{overflow-wrap:anywhere}.section{margin-top:27px}.head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}.head h2{margin:0;font-size:18px}.head small{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:11px}.tile{display:block;padding:15px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,#172c52,#0b1831);color:var(--text);text-decoration:none;min-height:83px}.tile b{display:block;font-size:14px}.tile span{display:block;color:var(--muted);font-size:12px;margin-top:5px}.list{display:grid;gap:8px}.entry{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 13px;border:1px solid var(--line);border-radius:13px;background:#0d1b36}.entry a{color:#b9edff;text-decoration:none;overflow-wrap:anywhere}.entry button{border:1px solid var(--line);background:#172b4d;color:#dbeaff;border-radius:9px;padding:7px 10px}.empty{color:var(--muted);font-size:13px;padding:12px}.notice{margin-top:20px;padding:13px 15px;border:1px solid #76e7ff44;border-radius:14px;background:#76e7ff0c;color:#c5dff2;font-size:12px}.error{color:#ffb6c0}.ok{color:#9fe9c0}.hidden{display:none!important}
-body.light{color-scheme:light;--text:#293d60;--muted:#617693;--line:#c3d8ef;background:linear-gradient(145deg,#f8fbff,#edf3ff 55%,#fff4fa)}body.light .browser{background:linear-gradient(145deg,#ffffffed,#f2f7ffed)}body.light .chrome,body.light .statusbar{background:#eaf2ffcc}body.light .navbtn,body.light .tab,body.light .tab-add{background:#e7f0ff;color:#405a7d}body.light .tab.active{background:#d6e8ff;color:#25466d}body.light .address input,body.light .page-input{background:#fff;color:#293d60}body.light .screen-wrap{background:#dce7f5}body.light .tile,body.light .entry{background:#fff;color:#293d60}body.light .entry a{color:#315d91}body.light .menubar{background:#ffffff70}body.light .bubble{background:#ffffff70;border-color:#ffffffd0;box-shadow:inset 0 1px 6px #fff,0 4px 14px #7896c322}
-@media(max-width:600px){.shell{padding:14px 10px 32px}.menubar{gap:10px;padding:8px}.menuhint{display:none}.bubble{width:31px;height:31px}.browser{border-radius:17px}.chrome{padding:9px}.toolbar{gap:5px}.navbtn{width:35px;height:35px}.address{order:2;flex-basis:100%}.go{min-height:40px}.page-tools{padding:8px}.screen-wrap{min-height:220px}.statusbar{align-items:flex-start;flex-direction:column}.hero{padding-top:22px}}
+:root{--gold:#e6b85c;--gl:#ffe6a0;--gd:#b3842d;--cy:#3fd8ff;--em:#34d399;--vi:#b178ff;--ro:#ff78c9;--rg:rgba(230,184,92,.34);--rs:rgba(147,167,196,.18);--tx:#f3f6fb;--mu:#93a7c4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{margin:0;background:linear-gradient(135deg,#040b18 0%,#08152b 45%,#040b18 100%);color:#f3f6fb;font-family:'Inter',system-ui,sans-serif;min-height:100vh;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+button{font-family:inherit;color:inherit;cursor:pointer;background:none;border:none}
+input,select,textarea{font-family:inherit}
+a{color:#3fd8ff;text-decoration:none}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.6;background-image:
+  radial-gradient(1px 1px at 9% 23%,#ffe6a0 50%,transparent 100%),
+  radial-gradient(1px 1px at 29% 71%,#3fd8ff 50%,transparent 100%),
+  radial-gradient(1.5px 1.5px at 57% 13%,#fff 50%,transparent 100%),
+  radial-gradient(1px 1px at 77% 36%,#ffe6a0 50%,transparent 100%),
+  radial-gradient(1px 1px at 91% 79%,#3fd8ff 50%,transparent 100%),
+  radial-gradient(1px 1px at 43% 90%,#fff 50%,transparent 100%)}
 
-/* NAVE — véritable interface verre dépoli et bulles translucides */
-:root{
- --bg:#070b1d;
- --panel:rgba(17,27,57,.48);
- --line:rgba(178,213,255,.25);
- --glass:rgba(211,231,255,.075);
- --text:#f4f8ff;
- --muted:#b7c5df;
- --cyan:#8cecff;
- --violet:#b8a0ff;
-}
-body{
- background:
-  radial-gradient(ellipse at 12% 18%,rgba(75,119,255,.28),transparent 34%),
-  radial-gradient(ellipse at 88% 26%,rgba(172,105,255,.23),transparent 32%),
-  radial-gradient(ellipse at 52% 100%,rgba(49,191,222,.14),transparent 42%),
-  linear-gradient(135deg,#050817 0%,#101630 48%,#080d20 100%);
- background-attachment:fixed;
-}
-.shell{position:relative;isolation:isolate}
-.shell:before,.shell:after{
- content:"";position:fixed;z-index:-1;pointer-events:none;border-radius:50%;
- filter:blur(1px);opacity:.5;animation:floatGlass 13s ease-in-out infinite;
-}
-.shell:before{
- width:230px;height:230px;left:-95px;top:24%;
- background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.42),rgba(133,177,255,.12) 34%,rgba(133,177,255,0) 72%);
- border:1px solid rgba(220,237,255,.16);
- box-shadow:inset 12px 12px 36px rgba(255,255,255,.08),0 0 70px rgba(97,139,255,.12);
-}
-.shell:after{
- width:175px;height:175px;right:-60px;top:62%;animation-delay:-6s;
- background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.35),rgba(188,135,255,.12) 40%,transparent 72%);
- border:1px solid rgba(235,220,255,.16);
- box-shadow:inset 10px 10px 28px rgba(255,255,255,.08),0 0 65px rgba(174,123,255,.12);
-}
-@keyframes floatGlass{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(16px,-22px,0)}}
-.top,.menubar,.browser,.notice,.tile,.entry{
- background:linear-gradient(135deg,rgba(190,213,255,.105),rgba(111,139,207,.035))!important;
- border:1px solid rgba(199,224,255,.22)!important;
- box-shadow:inset 0 1px 0 rgba(255,255,255,.13),0 16px 42px rgba(0,0,0,.2),0 0 24px rgba(104,151,255,.055);
- backdrop-filter:blur(24px) saturate(145%);
- -webkit-backdrop-filter:blur(24px) saturate(145%);
-}
-.menubar{border-radius:26px;background:rgba(181,205,255,.075)!important}
-.browser{overflow:hidden;border-radius:28px;background:rgba(9,17,39,.42)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.15),0 28px 85px rgba(0,0,0,.36),0 0 55px rgba(103,147,255,.09)}
-.chrome,.statusbar,.page-tools{
- background:rgba(184,210,255,.055)!important;
- backdrop-filter:blur(22px) saturate(140%);
- -webkit-backdrop-filter:blur(22px) saturate(140%);
-}
-.chrome,.page-tools{border-color:rgba(200,225,255,.16)}
-.soft-btn,.tool-btn,.navbtn,.tab,.tab-add,.address input,.page-input,.entry button{
- background:rgba(202,222,255,.085)!important;
- border:1px solid rgba(204,228,255,.25)!important;
- color:var(--text)!important;
- box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 5px 16px rgba(0,0,0,.12);
- backdrop-filter:blur(16px);
- -webkit-backdrop-filter:blur(16px);
-}
-.soft-btn:hover,.tool-btn:hover,.navbtn:hover,.tab:hover,.tab-add:hover{
- background:rgba(216,233,255,.17)!important;
- border-color:rgba(151,222,255,.48)!important;
-}
-.tab.active{background:rgba(103,179,255,.22)!important;border-color:rgba(130,225,255,.65)!important;box-shadow:0 0 22px rgba(103,203,255,.14),inset 0 1px 0 #ffffff35}
-.bubble{
- width:38px;height:38px;
- background:radial-gradient(circle at 30% 22%,rgba(255,255,255,.36),rgba(178,209,255,.12) 45%,rgba(119,149,220,.055) 100%)!important;
- border:1px solid rgba(228,240,255,.42)!important;
- box-shadow:inset 0 2px 8px rgba(255,255,255,.28),inset 0 -7px 15px rgba(99,128,203,.09),0 7px 22px rgba(0,0,0,.18),0 0 18px rgba(147,196,255,.12)!important;
- backdrop-filter:blur(18px) saturate(165%)!important;
- -webkit-backdrop-filter:blur(18px) saturate(165%)!important;
-}
-.menuitem:hover .bubble,.menuitem[aria-pressed=true] .bubble{transform:translateY(-2px) scale(1.05);background:rgba(195,225,255,.24)!important}
-.orb{
- border:1px solid rgba(240,248,255,.42);
- background:radial-gradient(circle at 28% 22%,rgba(255,255,255,.96) 0%,rgba(191,232,255,.72) 9%,rgba(104,164,235,.42) 29%,rgba(160,126,228,.28) 55%,rgba(230,150,218,.18) 76%,rgba(30,40,90,.16) 100%);
- box-shadow:inset 8px 8px 24px rgba(255,255,255,.32),inset -12px -15px 25px rgba(10,18,55,.42),0 0 34px rgba(114,220,255,.38),0 0 75px rgba(170,117,232,.23);
- backdrop-filter:blur(5px);
-}
-.hero p{color:#c6d5ef}
-.tile{border-radius:20px!important}
-.entry{border-radius:17px!important}
-.screen-wrap{background:rgba(3,7,18,.72)!important}
-.notice{color:#d2e4ff!important}
-@media(max-width:600px){
- .shell:before{width:150px;height:150px;left:-85px}
- .shell:after{width:125px;height:125px;right:-65px}
- .bubble{width:34px;height:34px}
- .browser{border-radius:22px}
-}
-body.light .top,body.light .menubar,body.light .browser,body.light .notice,body.light .tile,body.light .entry{
- background:rgba(255,255,255,.43)!important;
- border-color:rgba(255,255,255,.78)!important;
- box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 14px 36px rgba(89,122,171,.12);
- backdrop-filter:blur(24px) saturate(145%);
- -webkit-backdrop-filter:blur(24px) saturate(145%);
-}
-body.light .chrome,body.light .statusbar,body.light .page-tools{background:rgba(232,242,255,.42)!important}
-body.light .soft-btn,body.light .tool-btn,body.light .navbtn,body.light .tab,body.light .tab-add,body.light .address input,body.light .page-input,body.light .entry button{background:rgba(255,255,255,.48)!important;color:#293d60!important}
+.shell{max-width:1400px;margin:0 auto;padding:24px 28px 60px 60px;position:relative;z-index:1}
+.hidden{display:none!important}
 
+/* === MENU TIROIR À GAUCHE === */
+.menu-trigger{position:fixed;left:8px;top:50%;z-index:101;transform:translateY(-50%);width:22px;height:140px;background:linear-gradient(180deg,var(--gl),var(--gold),var(--gd));border-radius:0 11px 11px 0;box-shadow:6px 0 18px rgba(230,184,92,.4);display:grid;place-items:center;color:#040b18;font-size:9px;font-weight:700;letter-spacing:.15em;writing-mode:vertical-rl;padding:10px 0;opacity:.85}
+.menu-trigger:hover{opacity:1}
 
-/* NAVE — verre dépoli réellement visible */
-body{
-  position:relative;
-  isolation:isolate;
-  overflow-x:hidden;
-  background:
-    radial-gradient(ellipse at 18% 22%,rgba(75,130,255,.30),transparent 38%),
-    radial-gradient(ellipse at 82% 76%,rgba(157,91,255,.24),transparent 36%),
-    linear-gradient(145deg,#050918 0%,#101b3b 52%,#090d21 100%)!important;
-}
-body:before,body:after{
-  content:"";
-  position:fixed;
-  z-index:0;
-  display:block;
-  pointer-events:none;
-  border-radius:50%;
-  mix-blend-mode:screen;
-  filter:blur(1px);
-}
-body:before{
-  width:clamp(260px,42vw,560px);height:clamp(260px,42vw,560px);
-  left:-12vw;top:8vh;
-  background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.58) 0 2%,rgba(135,194,255,.34) 12%,rgba(100,125,255,.20) 38%,rgba(150,105,255,.10) 58%,transparent 73%);
-  border:1px solid rgba(230,244,255,.35);
-  box-shadow:inset 18px 18px 60px rgba(255,255,255,.18),inset -24px -28px 65px rgba(91,115,255,.18),0 0 110px rgba(103,147,255,.26);
-  animation:naveBubbleDrift 18s ease-in-out infinite;
-}
-body:after{
-  width:clamp(210px,30vw,410px);height:clamp(210px,30vw,410px);
-  right:-8vw;bottom:1vh;
-  background:radial-gradient(circle at 31% 23%,rgba(255,255,255,.52) 0 2%,rgba(202,177,255,.32) 12%,rgba(141,105,255,.20) 40%,rgba(96,196,255,.10) 61%,transparent 74%);
-  border:1px solid rgba(236,224,255,.34);
-  box-shadow:inset 15px 15px 48px rgba(255,255,255,.16),inset -18px -20px 55px rgba(159,119,255,.18),0 0 100px rgba(163,112,255,.24);
-  animation:naveBubbleDrift 22s ease-in-out infinite reverse;
-}
-@keyframes naveBubbleDrift{
-  0%,100%{transform:translate3d(0,0,0) scale(1)}
-  50%{transform:translate3d(28px,-24px,0) scale(1.06)}
-}
-.shell{position:relative;z-index:1}
-.top,.menubar,.browser,.notice,.tile,.entry{
-  background:rgba(20,34,72,.16)!important;
-  border:1px solid rgba(220,238,255,.42)!important;
-  backdrop-filter:blur(34px) saturate(190%)!important;
-  -webkit-backdrop-filter:blur(34px) saturate(190%)!important;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.30),inset 0 -1px 0 rgba(151,184,255,.12),0 18px 55px rgba(0,0,0,.24),0 0 34px rgba(112,164,255,.14)!important;
-}
-.top{border-radius:22px;padding:14px 16px}
-.menubar{background:rgba(33,49,91,.18)!important}
-.browser{background:rgba(7,15,39,.20)!important;border-radius:30px!important}
-.chrome,.page-tools,.statusbar{
-  background:rgba(151,188,255,.10)!important;
-  backdrop-filter:blur(30px) saturate(185%)!important;
-  -webkit-backdrop-filter:blur(30px) saturate(185%)!important;
-}
-.soft-btn,.tool-btn,.navbtn,.tab,.tab-add,.address input,.page-input,.entry button,.menuitem{
-  background:rgba(194,218,255,.14)!important;
-  border:1px solid rgba(225,240,255,.42)!important;
-  backdrop-filter:blur(24px) saturate(190%)!important;
-  -webkit-backdrop-filter:blur(24px) saturate(190%)!important;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 7px 22px rgba(0,0,0,.16)!important;
-}
-.bubble,.name-bubble{
-  background:radial-gradient(circle at 27% 22%,rgba(255,255,255,.78),rgba(189,220,255,.34) 27%,rgba(132,166,255,.16) 58%,rgba(255,255,255,.07) 100%)!important;
-  border:1px solid rgba(245,250,255,.78)!important;
-  box-shadow:inset 2px 3px 14px rgba(255,255,255,.56),inset -5px -7px 16px rgba(118,145,226,.18),0 8px 26px rgba(0,0,0,.22),0 0 28px rgba(154,203,255,.24)!important;
-  backdrop-filter:blur(24px) saturate(200%)!important;
-  -webkit-backdrop-filter:blur(24px) saturate(200%)!important;
-}
-.tile{min-height:100px!important;border-radius:22px!important}
-.entry{border-radius:18px!important}
-body.light:before,body.light:after{opacity:.55}
-body.light .top,body.light .menubar,body.light .browser,body.light .notice,body.light .tile,body.light .entry{
-  background:rgba(255,255,255,.22)!important;
-  border-color:rgba(255,255,255,.88)!important;
-  backdrop-filter:blur(34px) saturate(190%)!important;
-  -webkit-backdrop-filter:blur(34px) saturate(190%)!important;
-}
-@media(max-width:600px){
-  body:before{left:-32vw;top:14vh}
-  body:after{right:-26vw;bottom:10vh}
-  .browser{border-radius:23px!important}
-}
+.drawer{position:fixed;left:0;top:0;bottom:0;z-index:100;width:340px;background:linear-gradient(180deg,rgba(4,11,24,.98),rgba(8,21,43,.98));border-right:1px solid var(--rg);box-shadow:24px 0 60px rgba(0,0,0,.55);transform:translateX(calc(-100% + 8px));transition:transform .35s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;backdrop-filter:blur(24px)}
+.drawer.open,.drawer:hover,.drawer.dock-expanded{transform:translateX(0)}
+.drawer-head{padding:22px 20px 16px;border-bottom:1px solid var(--rs);display:flex;align-items:center;gap:12px}
+.logo-r{width:42px;height:42px;flex-shrink:0;border-radius:11px;background:linear-gradient(145deg,var(--gl),var(--gold),var(--gd));display:grid;place-items:center;color:#040b18;font-weight:700;font-size:22px;box-shadow:0 0 24px rgba(230,184,92,.5);font-family:'Cinzel',serif}
+.drawer-title{font-family:'Cinzel',serif;font-size:14px;color:var(--gl);letter-spacing:.1em;font-weight:600}
+.drawer-nav{flex:1;overflow-y:auto;padding:14px 12px;display:flex;flex-direction:column;gap:4px}
+.drawer-nav::-webkit-scrollbar{width:4px}
+.drawer-nav::-webkit-scrollbar-thumb{background:var(--rg);border-radius:2px}
+.drawer-section{font-size:9.5px;letter-spacing:.18em;color:var(--mu);text-transform:uppercase;padding:14px 10px 6px;font-weight:600}
+.nav-btn{position:relative;display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;color:var(--tx);font-size:13px;font-weight:500;width:100%;text-align:left;text-decoration:none;transition:all .22s}
+.nav-btn:hover{background:rgba(230,184,92,.08);color:var(--gl);text-decoration:none}
+.nav-icon{width:22px;height:22px;display:grid;place-items:center;font-size:16px;color:var(--cy);flex-shrink:0}
+.nav-btn:hover .nav-icon{color:var(--gl)}
+.drawer-footer{padding:14px 20px;border-top:1px solid var(--rs);font-size:10.5px;color:var(--mu);line-height:1.6}
+.drawer-footer .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--em);margin-right:6px;box-shadow:0 0 10px var(--em)}
 
+/* === TOP HEADER === */
+.top{display:flex;align-items:center;gap:14px;padding:16px 0;margin-bottom:24px;border-bottom:1px solid var(--rs);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:14px;min-width:0}
+.brand-logo{width:46px;height:46px;flex-shrink:0;border-radius:12px;background:linear-gradient(145deg,var(--gl),var(--gold),var(--gd));display:grid;place-items:center;color:#040b18;font-weight:700;font-size:24px;box-shadow:0 0 24px rgba(230,184,92,.5);font-family:'Cinzel',serif}
+.brand-title{font-size:15px;color:var(--gl);letter-spacing:.12em;font-weight:600;line-height:1;font-family:'Cinzel',serif}
+.brand-sub{font-size:9.5px;color:var(--mu);letter-spacing:.18em;text-transform:uppercase;margin-top:4px}
+.top-actions{margin-left:auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.sync-pill{display:flex;align-items:center;gap:8px;padding:7px 14px;background:rgba(9,22,43,.62);border:1px solid var(--rg);border-radius:20px;font-size:11.5px;color:var(--gl)}
+.sync-dot{width:7px;height:7px;border-radius:50%;background:var(--em);box-shadow:0 0 10px var(--em);animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.4}}
 
-/* NAVE — contours rose électrique sur toute l'interface */
-:root{
- --line:rgba(255,42,166,.92)!important;
- --cyan:#ff4fc3!important;
- --violet:#ff78d5!important;
-}
-.top,.menubar,.browser,.notice,.tile,.entry,
-.chrome,.page-tools,.statusbar,.tabs,.screen-wrap,
-.soft-btn,.menuitem,.tool-btn,.navbtn,.tab,.tab-add,
-.address input,.page-input,.go,.entry button,
-.bubble,.name-bubble,.orb{
- border-color:rgba(255,45,174,.92)!important;
-}
-.browser{
- border:2px solid #ff2daE!important;
- box-shadow:inset 0 0 0 1px rgba(255,133,211,.55),0 0 12px rgba(255,35,169,.62),0 0 34px rgba(255,35,169,.28),0 28px 85px rgba(0,0,0,.32)!important;
-}
-.chrome,.page-tools,.statusbar,.menubar,.top,.notice,.tile,.entry{
- box-shadow:inset 0 0 0 1px rgba(255,75,184,.20),0 0 13px rgba(255,45,174,.14)!important;
-}
-.address input,.page-input,.navbtn,.tool-btn,.soft-btn,.tab,.tab-add,.entry button,.menuitem{
- border:1.5px solid rgba(255,58,181,.94)!important;
- box-shadow:inset 0 0 0 1px rgba(255,169,224,.13),0 0 10px rgba(255,45,174,.24)!important;
-}
-.tab.active,.address input:focus,.page-input:focus,
-.navbtn:hover,.tool-btn:hover,.soft-btn:hover,.tab-add:hover{
- border-color:#ff8bd6!important;
- box-shadow:0 0 0 2px rgba(255,45,174,.18),0 0 18px rgba(255,45,174,.48)!important;
-}
-.bubble,.name-bubble{
- border:1.5px solid rgba(255,112,202,.98)!important;
- box-shadow:inset 0 1px 12px rgba(255,255,255,.52),0 0 14px rgba(255,45,174,.50),0 5px 20px rgba(0,0,0,.20)!important;
-}
-.orb{outline:1.5px solid rgba(255,70,185,.88);outline-offset:5px}
-body.light .top,body.light .menubar,body.light .browser,body.light .notice,
-body.light .tile,body.light .entry,body.light .chrome,body.light .page-tools,
-body.light .statusbar,body.light .tabs,body.light .screen-wrap,
-body.light .soft-btn,body.light .menuitem,body.light .tool-btn,
-body.light .navbtn,body.light .tab,body.light .tab-add,
-body.light .address input,body.light .page-input,body.light .entry button{
- border-color:rgba(235,24,148,.88)!important;
-}
+/* === BOUTONS === */
+.soft-btn,.tool-btn{border:1px solid var(--rg);background:rgba(9,22,43,.62);border-radius:10px;color:var(--gl);padding:9px 14px;font-size:12.5px;font-weight:500;transition:all .22s;display:inline-flex;align-items:center;gap:8px;text-decoration:none;cursor:pointer}
+.soft-btn:hover,.tool-btn:hover{background:rgba(230,184,92,.12);border-color:var(--gold);box-shadow:0 0 22px rgba(230,184,92,.25);transform:translateY(-1px);color:var(--gl);text-decoration:none}
+.soft-btn:disabled,.tool-btn:disabled{opacity:.4;cursor:not-allowed;transform:none;box-shadow:none}
 
-/* NAVE — commandes et recherche en violet électrique */
-#back,#forward,#reload{
-  color:#fff!important;
-  background:linear-gradient(145deg,#a855f7 0%,#7c3aed 48%,#5b21b6 100%)!important;
-  border:1.5px solid rgba(221,190,255,.98)!important;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.32),0 0 12px rgba(151,71,255,.58),0 0 25px rgba(124,58,237,.30)!important;
-  text-shadow:0 1px 3px rgba(31,8,66,.75);
-}
-#back:hover:not(:disabled),#forward:hover:not(:disabled),#reload:hover:not(:disabled){
-  background:linear-gradient(145deg,#c084fc 0%,#9333ea 52%,#6d28d9 100%)!important;
-  border-color:#ead5ff!important;
-  box-shadow:0 0 0 2px rgba(192,132,252,.22),0 0 22px rgba(168,85,247,.72)!important;
-}
-#back:disabled,#forward:disabled,#reload:disabled{
-  color:#e9d5ff!important;
-  background:linear-gradient(145deg,#6b3ca0,#492477)!important;
-  opacity:.72!important;
-}
-#query,.address input{
-  color:#fff!important;
-  caret-color:#e9c5ff!important;
-  background:linear-gradient(115deg,rgba(91,33,182,.94),rgba(109,40,217,.88) 52%,rgba(76,29,149,.96))!important;
-  border:1.5px solid rgba(255,58,181,.96)!important;
-  box-shadow:inset 0 1px 10px rgba(18,5,45,.38),inset 0 0 18px rgba(168,85,247,.20),0 0 13px rgba(168,85,247,.30)!important;
-}
-#query::placeholder,.address input::placeholder{
-  color:#eadbff!important;
-  opacity:1!important;
-}
-#query:focus,.address input:focus{
-  border-color:#d8b4fe!important;
-  box-shadow:inset 0 1px 10px rgba(18,5,45,.32),0 0 0 2px rgba(168,85,247,.28),0 0 22px rgba(168,85,247,.58)!important;
-}
-body.light #back,body.light #forward,body.light #reload{
-  color:#fff!important;
-  background:linear-gradient(145deg,#a855f7,#6d28d9)!important;
-}
-body.light #query,body.light .address input{
-  color:#fff!important;
-  background:linear-gradient(115deg,#6d28d9,#9333ea)!important;
-}
+/* === MENUBAR === */
+.menubar{display:flex;align-items:center;gap:18px;margin-bottom:24px;padding:10px 14px;border:1px solid var(--rs);border-radius:14px;background:rgba(9,22,43,.55);backdrop-filter:blur(12px)}
+.menuitem{display:flex;align-items:center;gap:10px;padding:4px 8px;border-radius:10px;color:var(--tx);font-size:13px;font-weight:500;transition:all .22s}
+.menuitem:hover{background:rgba(230,184,92,.08);color:var(--gl)}
+.bubble{width:38px;height:38px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--rg);background:radial-gradient(circle at 30% 25%,rgba(255,230,160,.32),rgba(230,184,92,.12) 55%,rgba(4,11,24,.6) 100%);box-shadow:inset 0 1px 4px rgba(255,255,255,.25),0 4px 12px rgba(0,0,0,.3);font-size:16px;color:var(--gl);transition:all .22s}
+.menuitem:hover .bubble,.menuitem[aria-pressed=true] .bubble{background:radial-gradient(circle at 30% 25%,rgba(255,230,160,.5),rgba(230,184,92,.25) 55%,rgba(4,11,24,.75) 100%);transform:translateY(-2px) scale(1.05);box-shadow:inset 0 1px 6px rgba(255,255,255,.35),0 0 20px rgba(230,184,92,.4),0 6px 16px rgba(0,0,0,.35)}
+.menuhint{margin-left:auto;color:var(--mu);font-size:11px;font-style:italic}
 
+/* === HERO === */
+.hero{text-align:center;padding:26px 20px 28px;margin-bottom:24px;position:relative;overflow:hidden;background:linear-gradient(145deg,rgba(9,22,43,.78),rgba(6,16,33,.88));border:1px solid var(--rg);border-radius:20px}
+.hero::after{content:"";position:absolute;right:-80px;top:-80px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(63,216,255,.14),transparent 60%);pointer-events:none}
+.orb{width:76px;height:76px;margin:0 auto 16px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff 0,#ffe6a0 8%,#e6b85c 28%,#3fd8ff 55%,#a78bfa 78%,#040b18 100%);box-shadow:0 0 32px rgba(230,184,92,.5),0 0 65px rgba(63,216,255,.35),inset -12px -16px 24px rgba(4,11,24,.85);animation:pulse 4s ease-in-out infinite;position:relative;z-index:1}
+@keyframes pulse{50%{transform:scale(1.06);box-shadow:0 0 48px rgba(230,184,92,.7),0 0 90px rgba(63,216,255,.5),inset -12px -16px 24px rgba(4,11,24,.85)}}
+.hero h1{display:flex;align-items:center;justify-content:center;gap:12px;font-family:'Cinzel',serif;font-size:clamp(28px,4.5vw,42px);color:var(--gl);line-height:1.1;margin-bottom:12px;position:relative;z-index:1;text-shadow:0 0 32px rgba(230,184,92,.18)}
+.name-bubble{width:26px;height:26px;flex:none;border-radius:50%;border:1px solid rgba(255,230,160,.9);background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.98),rgba(255,230,160,.78) 42%,rgba(230,184,92,.34) 100%);box-shadow:inset 0 1px 7px rgba(255,255,255,.95),0 0 16px rgba(230,184,92,.5),0 3px 10px rgba(0,0,0,.14)}
+.hero p{color:var(--mu);max-width:680px;margin:0 auto;font-size:14px;line-height:1.7;position:relative;z-index:1}
 
-/* NAVE — champ de saisie de la page en violet électrique */
-#page-input,.page-tools .page-input{
-  color:#fff!important;
-  caret-color:#e9c5ff!important;
-  background:linear-gradient(115deg,rgba(91,33,182,.96),rgba(109,40,217,.90) 52%,rgba(76,29,149,.98))!important;
-  border:1.5px solid rgba(255,58,181,.96)!important;
-  box-shadow:inset 0 1px 10px rgba(18,5,45,.38),inset 0 0 18px rgba(168,85,247,.20),0 0 13px rgba(168,85,247,.30)!important;
-}
-#page-input::placeholder,.page-tools .page-input::placeholder{
-  color:#eadbff!important;
-  opacity:1!important;
-}
-#page-input:focus,.page-tools .page-input:focus{
-  color:#fff!important;
-  border-color:#d8b4fe!important;
-  box-shadow:inset 0 1px 10px rgba(18,5,45,.32),0 0 0 2px rgba(168,85,247,.28),0 0 22px rgba(168,85,247,.58)!important;
-}
-body.light #page-input,body.light .page-tools .page-input{
-  color:#fff!important;
-  background:linear-gradient(115deg,#6d28d9,#9333ea)!important;
-}
+/* === BROWSER PANEL === */
+.browser{border:1px solid var(--rg);border-radius:20px;background:linear-gradient(145deg,rgba(9,22,43,.78),rgba(6,16,33,.88));box-shadow:0 22px 65px rgba(0,0,0,.4),0 0 30px rgba(230,184,92,.08);overflow:hidden;margin-bottom:24px}
+.chrome{padding:14px;border-bottom:1px solid var(--rs);background:rgba(4,11,24,.5)}
+.toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.navbtn{width:40px;height:40px;border-radius:11px;border:1px solid var(--rg);background:rgba(15,32,56,.85);color:var(--gl);font-size:17px;font-weight:700;transition:all .22s;display:grid;place-items:center}
+.navbtn:hover:not(:disabled){background:rgba(230,184,92,.15);border-color:var(--gold);box-shadow:0 0 18px rgba(230,184,92,.3);transform:translateY(-1px)}
+.navbtn:disabled{opacity:.35;cursor:not-allowed}
 
+.address{display:flex;gap:8px;flex:1;min-width:200px}
+.address input,.page-input{width:100%;min-width:0;border:1px solid var(--rs);border-radius:12px;background:rgba(4,11,24,.6);color:var(--tx);padding:11px 14px;outline:none;font-size:13px;transition:all .22s}
+.address input:focus,.page-input:focus{border-color:var(--cy);box-shadow:0 0 0 3px rgba(63,216,255,.1)}
+.address input::placeholder,.page-input::placeholder{color:var(--mu)}
+.go{border:1px solid transparent;border-radius:11px;padding:0 18px;background:linear-gradient(110deg,var(--gl),var(--gold));color:#040b18;font-weight:700;font-size:13px;transition:all .22s;cursor:pointer;box-shadow:0 0 20px rgba(230,184,92,.25)}
+.go:hover{box-shadow:0 0 28px rgba(230,184,92,.45);transform:translateY(-1px)}
+
+.tabs{display:flex;gap:8px;align-items:center;margin-top:12px;overflow-x:auto;padding-bottom:2px}
+.tabs::-webkit-scrollbar{height:4px}
+.tabs::-webkit-scrollbar-thumb{background:var(--rg);border-radius:2px}
+.tab{max-width:230px;min-width:100px;display:flex;align-items:center;gap:8px;padding:9px 12px;border:1px solid var(--rs);border-radius:11px;background:rgba(15,32,56,.7);color:var(--mu);white-space:nowrap;overflow:hidden;font-size:12.5px;font-weight:500;transition:all .22s;cursor:pointer}
+.tab:hover{background:rgba(230,184,92,.08);border-color:var(--rg);color:var(--gl)}
+.tab.active{background:linear-gradient(90deg,rgba(230,184,92,.18),rgba(230,184,92,.04));color:var(--gl);border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--rg),0 0 16px rgba(230,184,92,.2)}
+.tab span{overflow:hidden;text-overflow:ellipsis}
+.tab-add{width:36px;height:36px;flex:none;border:1px solid var(--rg);border-radius:11px;background:rgba(15,32,56,.85);color:var(--gl);font-size:20px;font-weight:700;transition:all .22s;cursor:pointer}
+.tab-add:hover:not(:disabled){background:rgba(230,184,92,.15);border-color:var(--gold);box-shadow:0 0 18px rgba(230,184,92,.3)}
+.tab-add:disabled{opacity:.35;cursor:not-allowed}
+
+.page-tools{display:flex;gap:8px;align-items:center;padding:12px 14px;border-bottom:1px solid var(--rs);flex-wrap:wrap;background:rgba(4,11,24,.35)}
+.page-input{flex:1;min-width:180px;padding:10px 13px}
+.page-tools .tool-btn{padding:9px 13px;font-size:12px}
+
+.screen-wrap{position:relative;background:#040b18;min-height:340px;display:grid;place-items:center;overflow:hidden}
+.screen-wrap img{display:block;width:100%;height:auto;max-height:78vh;object-fit:contain;cursor:crosshair;user-select:none;-webkit-user-drag:none}
+.screen-empty{padding:55px 20px;text-align:center;color:var(--mu)}
+.screen-empty strong{display:block;color:var(--gl);font-family:'Cinzel',serif;font-size:18px;margin-bottom:8px;font-weight:600}
+.screen-empty span{font-size:13px;line-height:1.6;display:block;max-width:440px;margin:0 auto}
+
+.statusbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 14px;background:rgba(4,11,24,.6);color:var(--mu);font-size:12px;border-top:1px solid var(--rs)}
+.statusbar span{overflow-wrap:anywhere}
+.statusbar .error{color:#fb7185}
+.statusbar .ok{color:var(--em)}
+
+/* === SECTIONS === */
+.section{margin-bottom:24px;padding:24px;background:linear-gradient(145deg,rgba(9,22,43,.75),rgba(6,16,33,.85));border:1px solid var(--rg);border-radius:16px}
+.head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid var(--rs)}
+.head h2{margin:0;font-family:'Cinzel',serif;font-size:16px;color:var(--gl);font-weight:600}
+.head small{color:var(--mu);font-size:11px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.tile{display:block;padding:16px;border:1px solid var(--rg);border-radius:14px;background:linear-gradient(145deg,rgba(15,32,56,.85),rgba(6,16,33,.85));color:var(--tx);text-decoration:none;min-height:88px;transition:all .22s;cursor:pointer}
+.tile:hover{border-color:var(--cy);transform:translateY(-3px);box-shadow:0 0 28px rgba(63,216,255,.2);text-decoration:none}
+.tile b{display:block;font-family:'Cinzel',serif;font-size:14px;color:var(--gl);font-weight:600}
+.tile span{display:block;color:var(--mu);font-size:11.5px;margin-top:6px}
+
+.list{display:grid;gap:8px}
+.entry{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 14px;border:1px solid var(--rs);border-radius:11px;background:rgba(4,11,24,.4);transition:all .22s}
+.entry:hover{border-color:var(--rg)}
+.entry a{color:var(--cy);text-decoration:none;overflow-wrap:anywhere;font-size:12.5px}
+.entry a:hover{text-decoration:underline}
+.entry button{border:1px solid var(--rg);background:rgba(15,32,56,.85);color:var(--gl);border-radius:9px;padding:6px 11px;font-size:11.5px;font-weight:500;transition:all .22s;cursor:pointer}
+.entry button:hover{background:rgba(251,113,133,.12);border-color:#fb7185;color:#fb7185}
+.empty{color:var(--mu);font-size:12.5px;padding:12px;text-align:center;font-style:italic}
+
+.notice{margin-top:20px;padding:14px 16px;border:1px solid rgba(63,216,255,.3);border-radius:14px;background:rgba(63,216,255,.04);color:#c5dff2;font-size:12px;line-height:1.7}
+
+/* === THÈME CLAIR (conservé) === */
+body.light{color-scheme:light;background:linear-gradient(145deg,#eef4fc 0%,#f6f9ff 48%,#fdf3fa 100%)}
+body.light::before{opacity:.3}
+body.light .top,body.light .menubar,body.light .browser,body.light .notice,body.light .tile,body.light .entry,body.light .section,body.light .hero{background:linear-gradient(145deg,rgba(255,255,255,.85),rgba(240,246,255,.85))!important;border-color:rgba(180,205,235,.4)!important;color:#293d60!important}
+body.light .brand-title,body.light .head h2,body.light .hero h1,body.light .tile b,body.light .tab.active,body.light .navbtn,body.light .tab-add,body.light .soft-btn,body.light .tool-btn{color:#1e3a6b!important}
+body.light .brand-sub,body.light .hero p,body.light .head small,body.light .tile span,body.light .statusbar,body.light .entry a{color:#4a6085!important}
+body.light .chrome,body.light .statusbar,body.light .page-tools{background:rgba(230,240,255,.7)!important}
+body.light .navbtn,body.light .tab,body.light .tab-add,body.light .soft-btn,body.light .tool-btn,body.light .entry button{background:rgba(230,240,255,.7)!important;color:#1e3a6b!important;border-color:rgba(180,205,235,.5)!important}
+body.light .tab.active{background:linear-gradient(90deg,rgba(230,184,92,.25),rgba(230,184,92,.08))!important;border-color:#e6b85c!important}
+body.light .address input,body.light .page-input{background:rgba(255,255,255,.85)!important;color:#293d60!important;border-color:rgba(180,205,235,.5)!important}
+body.light .screen-wrap{background:#f4f8fc}
+body.light .drawer{background:linear-gradient(180deg,rgba(240,246,255,.98),rgba(230,240,255,.98))!important;border-right-color:rgba(180,205,235,.5)!important}
+body.light .drawer-title,body.light .nav-btn{color:#1e3a6b!important}
+body.light .nav-btn:hover{background:rgba(230,184,92,.15)!important;color:#1e3a6b!important}
+body.light .drawer-section{color:#4a6085!important}
+body.light .drawer-footer{color:#4a6085!important;border-top-color:rgba(180,205,235,.5)!important}
+body.light .bubble{background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.98),rgba(230,184,92,.35) 60%,rgba(230,240,255,.7) 100%)!important;color:#8a6b2e!important;border-color:rgba(180,205,235,.5)!important}
+body.light .menuitem{color:#4a6085!important}
+body.light .menuitem:hover{background:rgba(230,184,92,.15)!important;color:#1e3a6b!important}
+
+/* === RESPONSIVE === */
+@media(max-width:720px){
+  .drawer{width:min(320px,88vw)}
+  .menu-trigger{height:100px;font-size:8px}
+  .shell{padding:18px 14px 60px 44px}
+  .top{flex-wrap:wrap;gap:10px}
+  .top-actions{width:100%;justify-content:space-between}
+  .menubar{gap:10px;padding:8px}
+  .menuhint{display:none}
+  .bubble{width:34px;height:34px;font-size:14px}
+  .browser{border-radius:16px}
+  .chrome{padding:10px}
+  .toolbar{gap:6px}
+  .navbtn{width:36px;height:36px}
+  .address{order:2;flex-basis:100%}
+  .page-tools{padding:10px}
+  .screen-wrap{min-height:240px}
+  .statusbar{align-items:flex-start;flex-direction:column}
+  .hero{padding:22px 16px}
+  .hero h1{font-size:24px}
+  .orb{width:58px;height:58px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
 </style>
 <link rel="stylesheet" href="/shared/universal-actions.css?v=20261213-1">
 </head>
 <body>
+
+<button class="menu-trigger" id="menuTrigger" aria-label="Ouvrir le menu">MENU</button>
+
+<aside class="drawer" id="drawer" aria-label="Navigation">
+  <div class="drawer-head">
+    <div class="logo-r">R</div>
+    <div class="drawer-title">UNIVERS NAV</div>
+  </div>
+  <nav class="drawer-nav">
+    <div class="drawer-section">Navigateur</div>
+    <button class="nav-btn" id="navFocusQuery" type="button"><span class="nav-icon">⌕</span>Barre d'adresse</button>
+    <button class="nav-btn" id="navOpenTabs" type="button"><span class="nav-icon">▤</span>Mes onglets</button>
+    <button class="nav-btn" id="navOpenFavorites" type="button"><span class="nav-icon">☆</span>Mes favoris</button>
+    <button class="nav-btn" id="navOpenHistory" type="button"><span class="nav-icon">◷</span>Historique</button>
+    <div class="drawer-section">Raccourcis</div>
+    <button class="nav-btn" id="navOpenQuick" type="button"><span class="nav-icon">✦</span>Accès rapides</button>
+    <div class="drawer-section">Univers</div>
+    <a class="nav-btn" href="https://nave-messagerie.rodolphetorrestirado.com/" target="_blank" rel="noopener"><span class="nav-icon">✉</span>Messagerie Nav</a>
+    <a class="nav-btn" href="https://univers.rodolphetorrestirado.com/" target="_blank" rel="noopener"><span class="nav-icon">✦</span>Retour à UNIVERS</a>
+  </nav>
+  <div class="drawer-footer">
+    <div><span class="dot"></span>Connecté à UNIVERS</div>
+    <div style="margin-top:5px;opacity:.7">Navigateur propriétaire</div>
+  </div>
+</aside>
+
 <main class="shell">
-<header class="top">
-  <div><div class="brand"><img class="brand-logo" src="https://univers.rodolphetorrestirado.com/assets/logos/rodolphe-r-bleu.jpeg" alt="Logo officiel R bleu Rodolphe Torres Tirado"><span>UNIVERS NAV</span></div><small>Votre navigateur propriétaire · un même outil dans votre écosystème</small></div>
-  <div class="top-actions"><button class="soft-btn" id="theme" type="button">☀ Mode clair</button><a class="soft-btn" href="https://nave-messagerie.rodolphetorrestirado.com/" style="text-decoration:none" aria-label="Revenir à la messagerie">← Messagerie</a><a class="soft-btn" href="https://univers.rodolphetorrestirado.com/" style="text-decoration:none">← Mon Univers</a></div>
-</header>
-<nav class="menubar" aria-label="Menus du Univers Nav">
-  <button class="menuitem" type="button" data-menu="fichier" aria-pressed="false"><span class="bubble">▤</span><span>Fichier</span></button>
-  <button class="menuitem" type="button" data-menu="outils" aria-pressed="false"><span class="bubble">✧</span><span>Outils</span></button>
-  <button class="menuitem" type="button" data-menu="favoris" aria-pressed="false"><span class="bubble">☆</span><span>Favoris</span></button>
-  <span class="menuhint">Bulles translucides · interface Univers Nav</span>
-</nav>
-<section class="hero"><div class="orb" aria-hidden="true"></div><h1><span>Univers Nav</span><span class="name-bubble" aria-hidden="true"></span></h1><p>Un véritable navigateur distant, piloté depuis Mon Univers. Ouvrez des sites, naviguez dans les pages et gérez plusieurs onglets sans quitter Univers Nav.</p></section>
 
-<section class="browser" aria-label="Univers Nav">
-  <div class="chrome">
-    <div class="toolbar">
-      <button class="navbtn" id="back" title="Page précédente" aria-label="Page précédente" disabled>‹</button>
-      <button class="navbtn" id="forward" title="Page suivante" aria-label="Page suivante" disabled>›</button>
-      <button class="navbtn" id="reload" title="Actualiser" aria-label="Actualiser" disabled>↻</button>
-      <form class="address" id="searchbar"><input id="query" type="text" autocomplete="url" placeholder="Saisir une adresse ou rechercher sur Internet…" aria-label="Adresse ou recherche" required><button class="go" type="submit">Aller ↗</button></form>
+  <header class="top">
+    <div class="brand">
+      <div class="brand-logo">R</div>
+      <div>
+        <div class="brand-title">UNIVERS NAV</div>
+        <div class="brand-sub">Navigateur propriétaire · Mon Univers</div>
+      </div>
     </div>
-    <div class="tabs" id="tabs"><span class="empty">Les onglets apparaîtront ici après la connexion.</span><button class="tab-add" id="newtab" type="button" title="Nouvel onglet" disabled>＋</button></div>
-  </div>
-  <div class="page-tools">
-    <input class="page-input" id="page-input" type="text" placeholder="Écrire dans la page sélectionnée…" aria-label="Texte à saisir dans la page">
-    <button class="tool-btn" id="test-internet" type="button" disabled>Tester Internet</button>
-    <button class="tool-btn" id="send-text" type="button" disabled>Envoyer</button>
-    <button class="tool-btn" id="close-tab" type="button" disabled>Fermer l’onglet</button>
-    <button class="tool-btn" id="refresh-screen" type="button" disabled>Actualiser l’écran</button>
-  </div>
-  <div class="screen-wrap" id="screen-wrap" tabindex="0" aria-label="Écran du navigateur distant">
-    <div class="screen-empty" id="screen-empty"><strong>Connexion à Univers Nav</strong><span>La session sécurisée sera ouverte après vérification de votre connexion à Mon Univers.</span></div>
-    <img id="screen" class="hidden" alt="Affichage de la page web ouverte dans Univers Nav" draggable="false">
-  </div>
-  <div class="statusbar"><span id="status">En attente de connexion sécurisée…</span><span id="current-url">Aucune page ouverte</span></div>
-</section>
+    <div class="top-actions">
+      <div class="sync-pill"><span class="sync-dot"></span><span>Connecté</span></div>
+      <button class="soft-btn" id="theme" type="button">☀ Mode clair</button>
+      <a class="soft-btn" href="https://nave-messagerie.rodolphetorrestirado.com/" aria-label="Revenir à la messagerie">← Messagerie</a>
+      <a class="soft-btn" href="https://univers.rodolphetorrestirado.com/">← Mon Univers</a>
+    </div>
+  </header>
 
-<section class="section" id="quick-links"><div class="head"><h2>Accès rapides</h2><small>Ouvrir dans Univers Nav</small></div><div class="grid">
-  <a class="tile" href="https://www.google.com/"><b>Google</b><span>Recherche Internet</span></a>
-  <a class="tile" href="https://duckduckgo.com/"><b>DuckDuckGo</b><span>Recherche privée</span></a>
-  <a class="tile" href="https://www.youtube.com/"><b>YouTube</b><span>Vidéos et musique</span></a>
-  <a class="tile" href="https://www.google.com/maps/"><b>Cartes</b><span>Plans et itinéraires</span></a>
-  <a class="tile" href="https://www.deepl.com/translator"><b>DeepL</b><span>Traduction</span></a>
-  <a class="tile" href="https://www.wikipedia.org/"><b>Wikipédia</b><span>Encyclopédie</span></a>
-</div></section>
-<section class="section" id="favorites"><div class="head"><h2>Mes favoris</h2><button class="soft-btn" id="add-favorite" type="button">＋ Ajouter</button></div><div id="bookmarks" class="list"></div></section>
-<section class="section" id="history"><div class="head"><h2>Historique récent</h2><button class="soft-btn" id="clear-history" type="button">Effacer</button></div><div id="history-list" class="list"></div></section>
-<div class="notice">Univers Nav utilise un navigateur Chromium distant fourni par Cloudflare Browser Run. Cette première version pilote l’affichage par captures d’écran et commandes de navigation. Les téléchargements, la navigation privée avancée, les permissions fines et l’optimisation du flux en direct seront ajoutés progressivement.</div>
+  <nav class="menubar" aria-label="Menus du Univers Nav">
+    <button class="menuitem" type="button" data-menu="fichier" aria-pressed="false"><span class="bubble">▤</span><span>Fichier</span></button>
+    <button class="menuitem" type="button" data-menu="outils" aria-pressed="false"><span class="bubble">✧</span><span>Outils</span></button>
+    <button class="menuitem" type="button" data-menu="favoris" aria-pressed="false"><span class="bubble">☆</span><span>Favoris</span></button>
+    <span class="menuhint">Bulles translucides · interface Univers Nav</span>
+  </nav>
+
+  <section class="hero">
+    <div class="orb" aria-hidden="true"></div>
+    <h1><span>Univers Nav</span><span class="name-bubble" aria-hidden="true"></span></h1>
+    <p>Un véritable navigateur distant, piloté depuis Mon Univers. Ouvrez des sites, naviguez dans les pages et gérez plusieurs onglets sans quitter Univers Nav.</p>
+  </section>
+
+  <section class="browser" aria-label="Univers Nav">
+    <div class="chrome">
+      <div class="toolbar">
+        <button class="navbtn" id="back" title="Page précédente" aria-label="Page précédente" disabled>‹</button>
+        <button class="navbtn" id="forward" title="Page suivante" aria-label="Page suivante" disabled>›</button>
+        <button class="navbtn" id="reload" title="Actualiser" aria-label="Actualiser" disabled>↻</button>
+        <form class="address" id="searchbar">
+          <input id="query" type="text" autocomplete="url" placeholder="Saisir une adresse ou rechercher sur Internet…" aria-label="Adresse ou recherche" required>
+          <button class="go" type="submit">Aller ↗</button>
+        </form>
+      </div>
+      <div class="tabs" id="tabs">
+        <span class="empty">Les onglets apparaîtront ici après la connexion.</span>
+        <button class="tab-add" id="newtab" type="button" title="Nouvel onglet" disabled>＋</button>
+      </div>
+    </div>
+    <div class="page-tools">
+      <input class="page-input" id="page-input" type="text" placeholder="Écrire dans la page sélectionnée…" aria-label="Texte à saisir dans la page">
+      <button class="tool-btn" id="test-internet" type="button" disabled>Tester Internet</button>
+      <button class="tool-btn" id="send-text" type="button" disabled>Envoyer</button>
+      <button class="tool-btn" id="close-tab" type="button" disabled>Fermer l'onglet</button>
+      <button class="tool-btn" id="refresh-screen" type="button" disabled>Actualiser l'écran</button>
+    </div>
+    <div class="screen-wrap" id="screen-wrap" tabindex="0" aria-label="Écran du navigateur distant">
+      <div class="screen-empty" id="screen-empty">
+        <strong>Connexion à Univers Nav</strong>
+        <span>La session sécurisée sera ouverte après vérification de votre connexion à Mon Univers.</span>
+      </div>
+      <img id="screen" class="hidden" alt="Affichage de la page web ouverte dans Univers Nav" draggable="false">
+    </div>
+    <div class="statusbar">
+      <span id="status">En attente de connexion sécurisée…</span>
+      <span id="current-url">Aucune page ouverte</span>
+    </div>
+  </section>
+
+  <section class="section" id="quick-links">
+    <div class="head">
+      <h2>Accès rapides</h2>
+      <small>Ouvrir dans Univers Nav</small>
+    </div>
+    <div class="grid">
+      <a class="tile" href="https://www.google.com/"><b>Google</b><span>Recherche Internet</span></a>
+      <a class="tile" href="https://duckduckgo.com/"><b>DuckDuckGo</b><span>Recherche privée</span></a>
+      <a class="tile" href="https://www.youtube.com/"><b>YouTube</b><span>Vidéos et musique</span></a>
+      <a class="tile" href="https://www.google.com/maps/"><b>Cartes</b><span>Plans et itinéraires</span></a>
+      <a class="tile" href="https://www.deepl.com/translator"><b>DeepL</b><span>Traduction</span></a>
+      <a class="tile" href="https://www.wikipedia.org/"><b>Wikipédia</b><span>Encyclopédie</span></a>
+    </div>
+  </section>
+
+  <section class="section" id="favorites">
+    <div class="head">
+      <h2>Mes favoris</h2>
+      <button class="soft-btn" id="add-favorite" type="button">＋ Ajouter</button>
+    </div>
+    <div id="bookmarks" class="list"></div>
+  </section>
+
+  <section class="section" id="history">
+    <div class="head">
+      <h2>Historique récent</h2>
+      <button class="soft-btn" id="clear-history" type="button">Effacer</button>
+    </div>
+    <div id="history-list" class="list"></div>
+  </section>
+
+  <div class="notice">
+    Univers Nav utilise un navigateur Chromium distant fourni par Cloudflare Browser Run. Cette première version pilote l'affichage par captures d'écran et commandes de navigation. Les téléchargements, la navigation privée avancée, les permissions fines et l'optimisation du flux en direct seront ajoutés progressivement.
+  </div>
+
 </main>
+
+<script>
+/* === MENU TIROIR === */
+(function(){
+  var drawer=document.getElementById('drawer');
+  var trigger=document.getElementById('menuTrigger');
+  function closeDrawer(){drawer.classList.remove('dock-expanded');}
+  if(trigger)trigger.addEventListener('click',function(){drawer.classList.toggle('dock-expanded');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeDrawer();});
+  document.addEventListener('click',function(e){
+    if(drawer.contains(e.target)||trigger.contains(e.target))return;
+    closeDrawer();
+  });
+  // Actions rapides du menu
+  var ids={
+    navFocusQuery:'query',
+    navOpenTabs:'tabs',
+    navOpenFavorites:'favorites',
+    navOpenHistory:'history',
+    navOpenQuick:'quick-links'
+  };
+  Object.keys(ids).forEach(function(btnId){
+    var btn=document.getElementById(btnId);
+    var targetId=ids[btnId];
+    if(!btn)return;
+    btn.addEventListener('click',function(){
+      var target=document.getElementById(targetId);
+      if(!target)return;
+      closeDrawer();
+      if(targetId==='query'){target.focus();return;}
+      target.scrollIntoView({behavior:'smooth',block:'start'});
+    });
+  });
+})();
+</script>
 
 <script type="module">
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
@@ -418,7 +413,7 @@ function normalizeAddress(raw) {
 }
 async function accessToken() {
   const { data, error } = await supabase.auth.getSession();
-  if (error || !data.session?.access_token) throw new Error("Connectez-vous d’abord à Mon Univers pour utiliser Univers Nav.");
+  if (error || !data.session?.access_token) throw new Error("Connectez-vous d'abord à Mon Univers pour utiliser Univers Nav.");
   naveAccessToken = data.session.access_token;
   return naveAccessToken;
 }
@@ -432,7 +427,7 @@ async function api(path, method = "GET", body) {
       body: body ? JSON.stringify(body) : undefined
     });
   } catch (error) {
-    if (error instanceof TypeError) throw new Error("Impossible de joindre le service Univers Nav. La connexion au navigateur distant n’a pas abouti. Vérifiez que le déploiement Cloudflare est terminé, puis réessayez.");
+    if (error instanceof TypeError) throw new Error("Impossible de joindre le service Univers Nav. La connexion au navigateur distant n'a pas abouti. Vérifiez que le déploiement Cloudflare est terminé, puis réessayez.");
     throw error;
   }
   const result = await response.json().catch(() => ({}));
@@ -474,9 +469,9 @@ function renderState(state) {
   ["back", "forward", "reload", "newtab", "close-tab", "refresh-screen", "send-text", "test-internet"].forEach(id => $(id).disabled = busy);
   if (state.url && state.url !== "about:blank") saveHistory(state.url, state.title || state.url);
   if (state.pageError) {
-    setStatus("Échec d’accès au site : " + state.pageError, "error");
+    setStatus("Échec d'accès au site : " + state.pageError, "error");
   } else if (state.loadTimedOut) {
-    setStatus("Page ouverte, mais le chargement prend plus de temps que prévu. Vous pouvez actualiser l’écran.", "error");
+    setStatus("Page ouverte, mais le chargement prend plus de temps que prévu. Vous pouvez actualiser l'écran.", "error");
   } else {
     setStatus("Navigateur distant connecté" + (state.readyState === "complete" ? " · page chargée" : " · chargement en cours"), "ok");
   }
@@ -615,7 +610,7 @@ function renderLists() {
 }
 $("add-favorite").addEventListener("click", () => {
   const url = normalizeAddress($("query").value || $("current-url").textContent);
-  if (!url) { setStatus("Ouvrez d’abord un site à ajouter aux favoris."); return; }
+  if (!url) { setStatus("Ouvrez d'abord un site à ajouter aux favoris."); return; }
   const label = prompt("Nom du favori :") || url;
   const items = readStore("bookmarks").filter(item => item.url !== url);
   items.unshift({ url, label });
@@ -685,7 +680,7 @@ try {
     }
     if (legacyImported) {
       const migrated = await saveNavePreferences();
-      if (!migrated) throw new Error("Les anciens favoris et réglages n’ont pas pu être transférés vers Mon Univers. Ils sont conservés sur cet appareil.");
+      if (!migrated) throw new Error("Les anciens favoris et réglages n'ont pas pu être transférés vers Mon Univers. Ils sont conservés sur cet appareil.");
     }
     for (const storageKey of safeToRemoveLegacy) {
       try { localStorage.removeItem(storageKey); } catch {}
@@ -697,8 +692,6 @@ try {
       if (session?.access_token) naveAccessToken = session.access_token;
       if (event === "SIGNED_OUT") location.replace("https://univers.rodolphetorrestirado.com/");
     });
-    // Fermer la session distante lorsque l'utilisateur quitte NAVE.
-    // Les données et préférences restent exclusivement dans Mon Univers.
     window.addEventListener("pagehide", () => {
       const token = naveAccessToken;
       if (!token) return;
@@ -715,7 +708,7 @@ try {
       const response = await fetch(API_BASE + "/health", { cache: "no-store" });
       health = await response.json().catch(() => ({}));
       if (!response.ok || health.service !== "NAVE") throw new Error("Le service Univers Nav ne répond pas correctement (" + response.status + ").");
-      if (!health.browserBinding) throw new Error("Le service Univers Nav est joignable, mais le navigateur distant n’est pas activé dans Cloudflare.");
+      if (!health.browserBinding) throw new Error("Le service Univers Nav est joignable, mais le navigateur distant n'est pas activé dans Cloudflare.");
     } catch (error) {
       if (error instanceof TypeError) throw new Error("Le service Univers Nav est injoignable. La route Cloudflare /nave-api ne répond pas. Vérifiez le déploiement du Worker NAVE.");
       throw error;
@@ -726,7 +719,9 @@ try {
   setStatus(error.message, "error");
 }
 </script>
+
 <script src="/ai-panel.js"></script>
-<script type="module" src="/assets/i18n.js"></script><script src="/shared/universal-actions.js?v=20261213-1" defer></script>
+<script type="module" src="/assets/i18n.js"></script>
+<script src="/shared/universal-actions.js?v=20261213-1" defer></script>
 </body>
 </html>
